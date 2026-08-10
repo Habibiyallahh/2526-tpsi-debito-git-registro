@@ -46,4 +46,5 @@ public class Studente {
         System.out.println("Nome: " + nome);
         System.out.println("Matricola: " + matricola);
         System.out.println("Voti: " + voti);
+
     }
