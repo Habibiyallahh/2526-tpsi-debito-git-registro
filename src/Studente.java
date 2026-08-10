@@ -30,5 +30,17 @@ public class Studente {
         voti.add(voto);
     }
 
+    public double calcolaMedia() {
+        if (voti.isEmpty()) {
+            return 0;   // caso lista vuota
+        }
+        int somma = 0;
+        for (int v : voti) {
+            somma += v;
+        }
+        return (double) somma / voti.size();
+    }
+
+
 
 }
