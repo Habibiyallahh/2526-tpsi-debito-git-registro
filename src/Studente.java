@@ -48,3 +48,4 @@ public class Studente {
         System.out.println("Voti: " + voti);
 
     }
+}
