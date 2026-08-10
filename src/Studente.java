@@ -25,4 +25,10 @@ public class Studente {
     public List<Integer> getVoti() {
         return voti;
     }
+
+    public void aggiungiVoto(int voto) {
+        voti.add(voto);
+    }
+
+
 }
