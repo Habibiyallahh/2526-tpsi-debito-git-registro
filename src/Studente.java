@@ -41,6 +41,9 @@ public class Studente {
         return (double) somma / voti.size();
     }
 
-
-
-}
+    public void stampaReport() {
+        System.out.println("REPORT STUDENTE     ");
+        System.out.println("Nome: " + nome);
+        System.out.println("Matricola: " + matricola);
+        System.out.println("Voti: " + voti);
+    }
