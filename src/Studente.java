@@ -12,7 +12,9 @@ public class Studente {
         this.nome = nome;
         this.matricola = matricola;
         this.voti = new ArrayList<>();
-    }public String getNome() {
+    }
+
+    public String getNome() {
         return nome;
     }
 
