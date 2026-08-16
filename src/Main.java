@@ -7,7 +7,7 @@ public class Main {
 
         System.out.print("Quanti studenti vuoi registrare? ");
         int numeroStudenti = scanner.nextInt();
-        scanner.nextLine(); // pulisce il buffer
+        scanner.nextLine();
 
         Studente[] studenti = new Studente[numeroStudenti];
 
@@ -30,7 +30,7 @@ public class Main {
                 int voto = scanner.nextInt();
                 studenti[i].aggiungiVoto(voto);
             }
-            scanner.nextLine(); // pulisce il buffer
+            scanner.nextLine();
         }
 
         System.out.println("\n RISULTATI");

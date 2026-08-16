@@ -32,7 +32,7 @@ public class Studente {
 
     public double calcolaMedia() {
         if (voti.isEmpty()) {
-            return 0;   // caso lista vuota
+            return 0;
         }
         int somma = 0;
         for (int v : voti) {
